@@ -7,7 +7,7 @@ Nekonect is a VPN client for Android that routes your traffic through free publi
 ## What Nekonect does not do
 
 - No sign-up, no account, no e-mail, no phone number.
-- No analytics or crash reporting in the app. This version contains no advertising.
+- No analytics or crash reporting in the app. Ads are described in the Advertising section below.
 - No server operated by us. Nekonect cannot send us your traffic, your IP address or your browsing history, because there is nowhere to send it.
 - No logs of the sites you visit.
 
@@ -22,6 +22,7 @@ The app makes only these connections of its own. Your own traffic goes only to t
 | `ipinfo.io` | Show your current IP address on the main screen | Normal mode: directly. Stealth mode: not used |
 | Tor network and Tor bridges, `bridges.torproject.org` (through Tor) | Stealth mode, and downloading app updates | Encrypted Tor connection |
 | `github.com`, `cdn.jsdelivr.net` (through Tor) | Check for and download Nekonect updates | Always through Tor with a bridge |
+| Adsterra ad servers (domains change; set in the signed update file) | Show banners and the "Support the developer" page | Directly, outside the VPN. Not in stealth mode |
 
 You can verify this list yourself with a traffic monitor such as PCAPdroid or NetGuard.
 
@@ -40,9 +41,17 @@ Nothing of this leaves your phone. Uninstalling Nekonect deletes it.
 
 Nekonect checks for updates through Tor. GitHub and jsDelivr see a request from a Tor exit node, not your IP address. Every update is signed: the app installs only files signed by the Nekonect developer.
 
-## Advertising (coming in a later version)
+## Advertising
 
-The first version of Nekonect has no advertising. Later versions will show ads. We will name the ad network here and describe what data, if any, it receives before the first version with ads is released.
+Nekonect is free and is paid for by ads from **Adsterra** (adsterra.com). Ads can be switched on or off by a signed update file, without a new app version.
+
+- **Banners.** A 320×50 banner marked "Ad" may appear on the Locations and Settings screens.
+- **"Support the developer".** A button in Settings opens an Adsterra ad page inside the app. It may show adult (18+) ads. Pressing it is voluntary and gives no reward.
+- **Real IP address.** Ads load directly from your phone, outside the VPN tunnel, because the ad network does not accept traffic through proxies. Adsterra therefore sees your real IP address, your device model and browser version (as any website does), and that the request came from Nekonect.
+- **What we do not pass.** Nekonect does not pass any user ID, advertising ID, location or other personal data to Adsterra. Ad views use no cookies and no stored data between views; everything is wiped after each view.
+- **Stealth mode.** In stealth mode banners are not loaded or refreshed, and the "Support the developer" button is unavailable.
+
+Adsterra's own privacy policy applies to the ads: https://adsterra.com/privacy-policy/
 
 ## Children
 
