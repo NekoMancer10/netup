@@ -46,7 +46,7 @@ Nekonect checks for updates through Tor. GitHub and jsDelivr see a request from 
 Nekonect is free and is paid for by ads from **Adsterra** (adsterra.com). Ads can be switched on or off by a signed update file, without a new app version.
 
 - **Banners.** A 320×50 banner marked "Ad" may appear on the Locations and Settings screens.
-- **"Support the developer".** A button in Settings opens an Adsterra ad page inside the app. It may show adult (18+) ads. Pressing it is voluntary and gives no reward.
+- **"Support the developer".** A button in Settings opens an Adsterra ad page inside the app. Pressing it is voluntary and gives no reward.
 - **Real IP address.** Ads load directly from your phone, outside the VPN tunnel, because the ad network does not accept traffic through proxies. Adsterra therefore sees your real IP address, your device model and browser version (as any website does), and that the request came from Nekonect.
 - **What we do not pass.** Nekonect does not pass any user ID, advertising ID, location or other personal data to Adsterra. Ad views use no cookies and no stored data between views; everything is wiped after each view.
 - **Stealth mode.** In stealth mode banners are not loaded or refreshed, and the "Support the developer" button is unavailable.
